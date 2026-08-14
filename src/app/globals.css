@@ -1,0 +1,202 @@
+body {
+    background: linear-gradient(45deg, #D7EEFF, #E0D7FF);
+    height: 130vh;
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.3);
+    padding: 3em;
+    border-radius: 20px;
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    box-shadow: 20px 20px 40px -6px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: all 0.2s ease-in-out;
+    width: 70rem;
+    height: 20rem;
+  }
+
+  .edit-modal{
+  
+    background: rgba(255, 255, 255, 0.3);
+    padding: 3em;
+    border-radius: 20px;
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    box-shadow: 20px 20px 40px -6px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: all 0.2s ease-in-out;
+    height: 25rem;
+  }
+  
+  label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2em;
+  }
+  
+  input,
+  select, textarea {
+    background: transparent;
+    width: 380px; /* Adjust width here */
+    padding: 0.5em;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(5px);
+    box-shadow: 4px 4px 60px rgba(0, 0, 0, 0.2);
+    color: black;
+    font-size: 18px;
+    font-family: Montserrat, sans-serif;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    height: 50px;
+    border-radius: 500px;
+ 
+  }
+
+
+  input:hover,
+  textarea:hover,
+  select:hover {
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 4px 4px 60px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  ::placeholder {
+    font-family: Montserrat, sans-serif;
+    font-weight: 400;
+    color: black;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  }
+  
+  .title {
+    text-align: center;
+    color: #c37892;
+    font-size: 33px;
+  }
+  
+  span{
+    color: #c37892 ;
+    font-size: 23px;
+    margin-right: 15px;
+
+  }
+
+  .submit-btn{
+    background: transparent;
+    color: #c37892;
+    border: 2px solid #c37892;
+    border-radius: 500px;
+    cursor: pointer;
+    padding: 10px;
+    width: 12rem;
+    font-size: 20px;
+
+  }
+
+  .submit-btn:hover{
+    background: #c37892;
+    color: white;
+  }
+
+  table, td, th {  
+    border: 2px solid #c37892;
+    text-align: left;
+
+  }
+  
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 40px;
+
+  }
+  
+  th, td {
+    padding: 15px;
+  }
+
+  th{
+    background-color: #c37892;
+    color: white;
+    font-size: 18px;
+  }
+
+
+
+  .edit-btn, .delete-btn{
+    margin-right: 10px;
+    border: 2px solid #c37892;
+    border-radius: 500px;
+    cursor: pointer;
+    padding: 10px;
+    width: 6rem;
+    font-size: 17px;
+
+  }
+
+  .delete-btn{
+    background: #c37892;
+    color: white;
+  }
+
+
+  .edit-btn{
+    background: transparent;
+    color: #c37892;
+  }
+ 
+ .save-btn{
+    background: transparent;
+    color: #c37892;
+    margin-right: 10px;
+    border: 2px solid #c37892;
+    border-radius: 500px;
+    cursor: pointer;
+    padding: 10px;
+    width: 10rem;
+    font-size: 17px;
+
+ }
+ .cancel-btn{
+    background: #c37892;
+    color: white;
+    margin-right: 10px;
+    border: 2px solid #c37892;
+    border-radius: 500px;
+    cursor: pointer;
+    padding: 10px;
+    width: 10rem;
+    font-size: 17px;
+ }
+
+ .save-btn:hover{
+    background: #c37892;
+    color: white;
+  }
+
+
+.filter-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10rem;
+  }
+  
+  .filter-container input, .filter-container select {
+    margin-left: 1rem;
+  }
+  .filter-container input{
+    height: 30px;
+
+  }
